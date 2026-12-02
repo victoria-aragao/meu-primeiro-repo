@@ -1,0 +1,48 @@
+name: Cadastrar material da Roots
+description: Crie uma ficha para um objeto do armário.
+title: "[Roots] "
+body:
+  - type: dropdown
+    id: categoria
+    attributes:
+      label: Categoria
+      options:
+        - Engenharia eletrônica
+        - Engenharia elétrica
+        - Engenharia mecânica
+    validations:
+      required: true
+
+  - type: textarea
+    id: uso
+    attributes:
+      label: Para que serve?
+      placeholder: Descreva como a equipe usa o objeto.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: situacao
+    attributes:
+      label: Disponibilidade
+      options:
+        - Disponível
+        - Em uso
+        - Em manutenção
+        - Indisponível
+    validations:
+      required: true
+
+  - type: textarea
+    id: foto
+    attributes:
+      label: Foto do objeto
+      description: Anexe uma foto do material usando o controle de anexo deste campo.
+    validations:
+      required: true
+
+  - type: input
+    id: local
+    attributes:
+      label: Local no armário
+      placeholder: Prateleira do meio, caixa 2
